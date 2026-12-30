@@ -1,0 +1,63 @@
+# Claro e escuro seguem o sistema; dá para trocar em Settings.
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+baseRadius = "6px"
+buttonRadius = "6px"
+linkUnderline = true
+
+[theme.light]
+primaryColor = "#111111"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f7f7f7"
+textColor = "#111111"
+linkColor = "#111111"
+borderColor = "#dcdcdc"
+redColor = "#8f0d0d"
+redBackgroundColor = "#ffb8b3"
+redTextColor = "#8f0d0d"
+orangeColor = "#565656"
+yellowColor = "#5c3f00"
+yellowBackgroundColor = "#ffd83d"
+yellowTextColor = "#5c3f00"
+greenColor = "#005c2e"
+greenBackgroundColor = "#a6f5c5"
+greenTextColor = "#005c2e"
+blueColor = "#003d99"
+blueBackgroundColor = "#b3d4ff"
+blueTextColor = "#003d99"
+violetColor = "#565656"
+grayColor = "#565656"
+chartCategoricalColors = ["#1f7aff", "#ff7a00", "#00a86b", "#8b46ff", "#e8a400", "#f0307a"]
+
+[theme.dark]
+primaryColor = "#7a7a7a"
+backgroundColor = "#111111"
+secondaryBackgroundColor = "#1b1b1b"
+textColor = "#ededed"
+linkColor = "#ededed"
+borderColor = "#3d3d3d"
+redColor = "#ffd9d6"
+redBackgroundColor = "#9e1c1c"
+redTextColor = "#ffd9d6"
+orangeColor = "#a3a3a3"
+yellowColor = "#fff0b8"
+yellowBackgroundColor = "#755200"
+yellowTextColor = "#fff0b8"
+greenColor = "#c4ffdd"
+greenBackgroundColor = "#05663a"
+greenTextColor = "#c4ffdd"
+blueColor = "#cfe3ff"
+blueBackgroundColor = "#0b4299"
+blueTextColor = "#cfe3ff"
+violetColor = "#a3a3a3"
+grayColor = "#a3a3a3"
+chartCategoricalColors = ["#2f86ff", "#e66a00", "#00a86b", "#9558ff", "#bd8800", "#f0307a"]
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 20
